@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Student AI Earn Platform</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f4f6f8;
+    }
+    .container {
+      padding: 20px;
+      max-width: 420px;
+      margin: auto;
+    }
+    h1 {
+      text-align: center;
+      color: #2c3e50;
+    }
+    .card {
+      background: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      margin-top: 20px;
+    }
+    button {
+      width: 100%;
+      padding: 12px;
+      margin-top: 10px;
+      border: none;
+      border-radius: 8px;
+      background: #007bff;
+      color: white;
+      font-size: 16px;
+    }
+    .lang-btn {
+      background: #6c757d;
+    }
+    p {
+      text-align: center;
+      font-size: 14px;
+      color: #555;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+
+    <button class="lang-btn" onclick="switchLanguage()">Switch Language</button>
+
+    <h1 id="title">Student AI Earn Platform</h1>
+
+    <div class="card">
+      <p id="desc">
+        Earn money using AI-based simple tasks. No investment required.
+      </p>
+
+      <button id="loginBtn">Login / Sign Up</button>
+    </div>
+
+  </div>
+
+  <script>
+    let language = "en";
+
+    const text = {
+      en: {
+        title: "Student AI Earn Platform",
+        desc: "Earn money using AI-based simple tasks. No investment required.",
+        login: "Login / Sign Up"
+      },
+      hi: {
+        title: "स्टूडेंट एआई अर्न प्लेटफॉर्म",
+        desc: "एआई आधारित आसान कार्यों से पैसे कमाएं। कोई निवेश नहीं।",
+        login: "लॉगिन / साइन अप"
+      }
+    };
+
+    function switchLanguage() {
+      language = language === "en" ? "hi" : "en";
+      document.getElementById("title").innerText = text[language].title;
+      document.getElementById("desc").innerText = text[language].desc;
+      document.getElementById("loginBtn").innerText = text[language].login;
+    }
+  </script>
+
+</body>
+</html>
